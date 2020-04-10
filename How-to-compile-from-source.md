@@ -10,6 +10,9 @@
 5. Open DirectXTK solution (Desktop_2019_Win10) with VS2019 and build it (both configurations, Debug and Release)
 6. Modify the ddraw project properties (remember, for both configurations Debug and Release):
     - VC++ Directories/Include Directories: point to your `DirectXTK\Inc` and `openvr` folders
+    - C/C++/Code Generation/Runtime Library: (this must match the properties of the DirectXTK project or it will fail linking.
+        - Release: Multi-Threaded DLL (/MD)
+        - Debug: Multi-Threaded Debug DLL (/MDd)
     - Linker/General/Additional Library Directories: modify the path to point to your own directories.
         - Release configuration: <base_path>\DirectXTK\Bin\Desktop_2019_Win10\Win32\Release; <base_path>\openvr\lib\win32
         - Debug configuration: <base_path>\DirectXTK\Bin\Desktop_2019_Win10\Win32\Debug; <base_path>\openvr\lib\win32
