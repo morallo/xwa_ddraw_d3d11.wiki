@@ -29,6 +29,12 @@ https://developer.oculus.com/documentation/native/pc/dg-performance-tutorial/
 - The launching script [needs to be fixed to run in Spanish language versions of Windows](https://www.yosoygames.com.ar/wp/2016/09/solving-gpuview-4000-was-unexpected-at-this-time-error/), or it will fail to detect the available memory.
 - It includes VR vsync events that can be displayed later in GPUView.
 
+## UIforETW
+
+https://github.com/google/UIforETW
+
+- Opensource GUI for XPerf, to ease the capturing of traces. I haven't tested it yet.
+
 # Sampling rate
 
 All the tools are based on Event Tracing for Windows, to be able to register events with a very low impact on performance. To be able to do this, they use sampling. Instead of recording all the events, they periodically check what function is running and collect the stack trace.
