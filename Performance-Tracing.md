@@ -27,7 +27,7 @@ https://developer.oculus.com/documentation/native/pc/dg-performance-tutorial/
 - Tool from oculus based on XPerf
 - The launching script includes specific provider GUIDs to capture their events. It can be modified to capture also OpenVR/SteamVR events (just adding one line like in SteamVR instructions to install GPUView).
 - The launching script [needs to be fixed to run in Spanish language versions of Windows](https://www.yosoygames.com.ar/wp/2016/09/solving-gpuview-4000-was-unexpected-at-this-time-error/), or it will fail to detect the available memory.
-- It includes VR vsync events that can be displayed later in GPUView.
+- It includes VR vsync events that can be displayed later in GPUView (see the end of the tutorial linked above).
 
 ## UIforETW
 
@@ -61,7 +61,7 @@ It's possible to confgure the symbols in WPA and GPUView. I have failed to load 
 
 ## Symbols in GPUView
 
-TODO
+- `Options->Symbol Path...`
 
 ## Symbols in NVIDIA Nsight Systems
 
