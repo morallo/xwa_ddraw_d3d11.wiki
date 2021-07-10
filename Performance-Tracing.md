@@ -128,3 +128,6 @@ From my own PC (`logman query providers`):
 * NVIDIA-VR-DirectMode                     {9FC6A966-F8CE-4488-9438-38A247ADEE3C}
 * OVR-SDK-LibOVR                           {553787FC-D3D7-4F5E-ACB2-1597C7209B3C}
 * OVR-USBVid                               {091292F9-4F6C-47E1-B483-35D399D45C4C}
+
+# Other references
+https://ikrima.dev/ue4guide/performance-optimization/gpu-perf-optimization/gpuview/
