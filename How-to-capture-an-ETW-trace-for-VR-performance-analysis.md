@@ -31,7 +31,7 @@ Run this command in an Administrator command line (Open Win menu, type CMD, righ
 - Click on `Start` in WPR
 - Alt-tab back to the game
 - Wait for a few seconds while interacting with the game, doing whatever causes slow-downs.
-- Alt-tab back to WPR and click Stop
+- Alt-tab back to WPR and click `Stop`
 
 # Step 3. Upload .etl file and share it
 The merged.etl file will be quite big, depending on how much time was recorded. You can upload it to Dropbox or a similar place to share with someone that can review it in GPUView.
