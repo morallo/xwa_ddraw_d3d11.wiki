@@ -1,6 +1,7 @@
 I have tried several options to trace the execution in order to visualize performance. The process has 2 separate steps that can be run in different environments.
 
 1. Collect a trace while running the game. See [How to capture an ETW trace for VR performance analysis](https://github.com/morallo/xwa_ddraw_d3d11/wiki/How-to-capture-an-ETW-trace-for-VR-performance-analysis)
+2. Analyze in one of the ETL visualization tools
 
 # Tools
 ## GPUView (visualization)
