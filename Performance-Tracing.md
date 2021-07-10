@@ -23,7 +23,7 @@ https://developer.oculus.com/documentation/native/pc/dg-performance-tutorial/
 
 https://github.com/google/UIforETW
 
-- Opensource GUI for XPerf, to ease the capturing of traces. It has some advantages over WPR but it's not adapted to get GPUView captures.
+- Opensource GUI for XPerf, to ease the capturing of traces. It has some advantages over WPR but it's [not adapted to get GPUView captures](https://github.com/google/UIforETW/issues/124).
 
 ## Analysis and visualization
 
@@ -41,6 +41,8 @@ https://docs.microsoft.com/en-us/windows-hardware/drivers/display/using-gpuview
 ### Windows Performance Analyzer
 
 Mostly for statistical analysis of CPU usage: what functions the program spends most time on.
+
+https://randomascii.wordpress.com/2012/06/19/wpaxperf-trace-analysis-reimagined/
 
 ### NVIDIA Nsight Systems
 
@@ -92,6 +94,21 @@ It's possible to confgure the symbols in WPA and GPUView. I have failed to load 
 - The symbol paths are set in the capture configuration
 - `Sample target process->Collect call stacks of executing threads->Symbol locations`
 - `Collect thread activity->Collect call stacks of blocked threads->Symbol locations`
+
+
+# Code instrumentation
+
+## Performance markers
+It's possible to instrument the code with markers to group different actions in a hierarchy.
+For D3D11 you can use [ID3DUserDefinedAnnotation()](https://docs.microsoft.com/en-us/windows/win32/api/d3d11_1/nn-d3d11_1-id3duserdefinedannotation)
+
+This can be later used in some visualization tools:
+* https://docs.microsoft.com/en-us/visualstudio/profiling/gpu-usage?view=vs-2019
+* https://docs.nvidia.com/nsight-graphics/2018.4/content/nsight_graphics/performance_markers_d3d11.htm
+
+## Custom ETW events
+https://knarkowicz.wordpress.com/2013/05/25/simple-gpuview-custom-event-markers/
+
 
 # ETW providers reference
 
