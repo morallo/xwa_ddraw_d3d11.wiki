@@ -107,6 +107,9 @@ This can be later used in some visualization tools:
 * https://docs.nvidia.com/nsight-graphics/2018.4/content/nsight_graphics/performance_markers_d3d11.htm
 
 ## Custom ETW events
+
+https://docs.microsoft.com/en-us/windows/win32/tracelogging/trace-logging-portal
+
 https://knarkowicz.wordpress.com/2013/05/25/simple-gpuview-custom-event-markers/
 
 
