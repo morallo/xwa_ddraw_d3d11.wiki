@@ -78,6 +78,11 @@ To be able to identify the functions that are being executed, you need to have t
 
 It's possible to confgure the symbols in WPA and GPUView. I have failed to load them in NVIDIA Nsight Systems and that is why that tool ended up being quite useless in my case.
 
+## Symbols from xwingalliance.exe
+It should be possible to reuse the IDA reverse engineered database transformed into a PDB
+
+https://github.com/Mixaill/FakePDB
+
 ## Symbols in WPA
 
 1. `Trace->Configure symbol paths`.
