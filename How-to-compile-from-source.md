@@ -4,6 +4,8 @@
     - Visual C++ for Game development
     - MSVC Runtime v141 (it will not be the default because it's not the latest)
 3. Clone the xwa_ddraw_d3d11 project from Github
+    - `git clone --recurse-submodules https://github.com/Prof-Butts/xwa_ddraw_d3d11.git
+    - If you had already cloned the repo without submodules, go into the repo folder and run `git submodule update --init` to clone the `Hook_XWACockpitLook` submodule.
 4. Download the dependencies:
     - [DirectXTK](https://github.com/microsoft/DirectXTK)
     - [OpenVR](https://github.com/ValveSoftware/openvr/)
