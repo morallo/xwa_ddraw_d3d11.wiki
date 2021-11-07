@@ -135,9 +135,6 @@ From valve log.cmd for SteamVR (https://pastebin.com/T0nbnPvK):
 
 From my own PC (`logman query providers`):
 * NVFT-ETW-OPENVR                          {B37F4CA5-5507-42CF-B8C7-BABE280601D2}
-* NVIDIA-VR-DirectMode                     {9FC6A966-F8CE-4488-9438-38A247ADEE3C}
-* OVR-SDK-LibOVR                           {553787FC-D3D7-4F5E-ACB2-1597C7209B3C}
-* OVR-USBVid                               {091292F9-4F6C-47E1-B483-35D399D45C4C}
 
 From Mattifestation's [big list of ETW providers](https://gist.github.com/mattifestation/04e8299d8bc97ef825affe733310f7bd):
 * Microsoft.Windows.Holographic.MixedRealityMode    {60d6e217-d25b-504f-83d5-c2deb6a854e5}
