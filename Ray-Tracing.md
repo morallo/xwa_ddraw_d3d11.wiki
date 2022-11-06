@@ -10,6 +10,16 @@ It requires to [compile Embree for 32bits](https://github.com/morallo/xwa_ddraw_
 ## RadeonRays SDK
 https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK
 
+RadeonRays is a ray intersection acceleration library. AMD developed RadeonRays to help developers make the most of GPU and to eliminate the need to maintain hardware-dependent code.
+
+The library offers a well-defined C API for scene building and performing asynchronous ray intersection queries.
+
+RadeonRays is not limited to AMD hardware, a specific operating system or graphics framework. The library helps assure compatibility and best performance across a wide range of hardware platforms.
+
+The library supports the following graphics and GPGPU frameworks as its backends:
+
+- DirectX12
+- Vulkan
 
 # Examples
 - https://github.com/rtarun9/ComputePathTracer
