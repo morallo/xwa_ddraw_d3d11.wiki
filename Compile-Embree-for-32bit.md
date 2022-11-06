@@ -45,7 +45,8 @@ You may need to reload the configuration by selecting another one and re-selecti
 - Configuration type=**RelWithDebInfo**
 - Toolset=**msvc_x86_x64** (target x86 with the x64 compiler, should be faster)
 - In the section "Cmake variables and cache":
-  - EMBREE_MAX_ISA=AVX (or SSE2, SSE4.2 if you want to maintain compatibility with older CPUs).
+  - ~~EMBREE_MAX_ISA=AVX (or SSE2, SSE4.2 if you want to maintain compatibility with older CPUs).~~
+  Even if you compile Embree with EMBREE_MAX_ISA=AVX512, the library will choose the best ISA at runtime depending on the available features of the current CPU.
   - EMBREE_ISPC_EXECUTABLE=\<path to your Intel compiler ispc.exe\>
   - EMBREE_TASKING_SYSTEM=PPL (unless you want to use TBB that requires a separate install and to redistribute the tbb DLLs)
 - In the Advanced settings (you need to click on `Show advanced settings`
