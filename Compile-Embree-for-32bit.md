@@ -66,3 +66,15 @@ If everything goes well (check the Output window for `1> CMake generation finish
 
 You can now open the `embree3.sln` by double clicking like a normal VS solution.
 
+# Compile embree
+
+Just choose the `embree` project inside the `kernels` folder, right click and `Build`.
+Go take a (very long) coffee, as the compilation may take a while.
+
+The binaries will be generated in the `out\build\x86-Release`.
+To use it in your Visual Studio project, you will need:
+
+- `include\embree3\*.h` headers (copied or referenced in the project settings)
+- `embree3.lib` as external library.
+- `embree3.pdb` if you want to have debug symbols.
+- `embree3.dll` in your final application folder.
