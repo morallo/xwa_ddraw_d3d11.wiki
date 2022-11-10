@@ -8,8 +8,9 @@ Allows for high performance multithreaded Ray Tracing operations in CPU, using l
 It requires to [compile Embree for 32bits](https://github.com/morallo/xwa_ddraw_d3d11/wiki/Compile-Embree-for-32bit), since the binary releases are only for 64bit.
 
 ## RadeonRays
-https://github.com/aurorasolar/RadeonRays
-https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK
+
+- https://github.com/aurorasolar/RadeonRays
+- https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK
 
 RadeonRays is a ray intersection acceleration library. AMD developed RadeonRays to help developers make the most of GPU and to eliminate the need to maintain hardware-dependent code.
 
