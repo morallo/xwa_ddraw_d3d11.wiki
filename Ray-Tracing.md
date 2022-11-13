@@ -36,3 +36,4 @@ The library supports the following graphics and GPGPU frameworks as its backends
 - https://www.gamedev.net/forums/topic/706549-compute-shader-ray-tracing/5424543/
 - https://developer.nvidia.com/blog/accelerated-ray-tracing-cuda/
 - https://blog.imaginationtech.com/implementing-fast-ray-traced-soft-shadows-in-a-game-engine/
+- https://www.gdcvault.com/play/1022485/Advanced-Visual-Effects-With-DirectX
