@@ -13,11 +13,11 @@ Use: in-flight.
 ## Compressed on disk
 
 - Format 7:
-Format: 8-bit indexed colors and 1-bit alpha, rle compressed.
+Format: 8-bit indexed colors and 1-bit alpha, run-length-encoding compressed.
 Use: concourse or in-flight.
 
 - Format 23:
-Format: 8-bit indexed colors and 8-bit alpha, rle compressed.
+Format: 8-bit indexed colors and 8-bit alpha, run-length-encoding compressed.
 Use: concourse.
 
 - Format 25:
@@ -27,8 +27,11 @@ Use: in-flight
 - Zipped PNG, JPG, GIF (effects ddraw)
  
   -  https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184518&hilit=Side#p184518
-  - Cons: creates temporary unzipped files in the XWA folder
-  - Redundant compression? If the base image format is already compressed like jpg and png, the zip will not reduce size much, but incur higher loading times.
+  - Cons:
+    - Only supported for side-loaded images, not for the native DATs like planet.dat
+    - Not supported by JeremyA's Golden ddraw (to be confirmed)
+    - creates temporary unzipped files in the XWA folder
+    - Redundant compression? If the base image format is already compressed like jpg and png, the zip will not reduce size much, but incur higher loading times.
 
 # Potential improvements
 
