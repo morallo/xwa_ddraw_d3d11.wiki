@@ -1,25 +1,34 @@
-1. Download Visual Studio 2019 (previous versions may work too, but these instructions will focus on that version)
-2. Install Visual Studio 2019 with the following components:
+## Basic setup
+1. Download Visual Studio 2022(previous versions may work too, but these instructions will focus on that version)
+2. Install Visual Studio 2022with the following components:
     - Visual C++ for Windows applications
     - Visual C++ for Game development
-    - MSVC Runtime v141 (it will not be the default because it's not the latest)
+    - MSVC Runtime v143 (Platform Toolset from Visual Studio 2022)
+    - Windows 10 SDK (10.0.19041.0 preferably) 
 3. Clone the xwa_ddraw_d3d11 project from Github
     - `git clone --recurse-submodules https://github.com/Prof-Butts/xwa_ddraw_d3d11.git
     - If you had already cloned the repo without submodules, go into the repo folder and run `git submodule update --init` to clone the `Hook_XWACockpitLook` submodule.
-4. Download the dependencies:
-    - [DirectXTK](https://github.com/microsoft/DirectXTK)
-    - [OpenVR](https://github.com/ValveSoftware/openvr/)
-5. Open DirectXTK project (Desktop_2019) with VS2019
-    - change the Runtime parameter in the `DirectXTK_Desktop_2019` project properties (right click, Properties).
-        - Release configuration: C/C++ -> Code Generation -> Runtime Library = Multi-Threaded (/MT)
-        - Debug configuration: C/C++ ->  Code Generation -> Runtime Library = Multi-Threaded Debug (/MTd)
-    - Build the `DirectXTK_Desktop_2019` project (right click, Build), in Release configuration, x86. If you try to build the whole solution, it may fail.
-6. Modify the ddraw project properties (remember, for both configurations Debug and Release). To avoid conflicts with the upstream project definition files, you should use Property Sheets. To edit them, you need to display the `Property Manager` window in VS (View->Other Windows->Property Manager). Then doubleclick the `PropertySheetDebug` and `PropertySheetRelease` files in the corresponding folders of the ddraw project and perform the following modifications:
-    - VC++ Directories/Include Directories: point to your `DirectXTK\Inc` and `openvr` folders
-    - C/C++/Code Generation/Runtime Library: (this must match the properties of the DirectXTK project or it will fail linking).
-        - Release: Multi-Threaded (/MT)
-        - Debug: Multi-Threaded Debug (/MTd)
-    - Linker/General/Additional Library Directories: modify the path to point to your own directories.
-        - Release configuration: <base_path>\DirectXTK\Bin\Desktop_2019_Win10\Win32\Release; <base_path>\openvr\lib\win32
-        - Debug configuration: <base_path>\DirectXTK\Bin\Desktop_2019_Win10\Win32\Debug; <base_path>\openvr\lib\win32
-    - Build Events/Post-build events/Command Line: modify to point to your XWA folder.
+4. Open the `impl11.sln` solution with Visual Studio 2022.
+    - If prompted, do not Upgrade the solution to a newer version of Windows nor platform toolkit. Try to install the required versions instead.
+5. Build solution. It should build correctly, despite some warnings. The ddraw.dll will be output to the `impl11/Release/` folder.
+
+## Optional quality of life improvements
+
+### Copy ddraw.dll automatically to XWA folder
+1. Copy property template files
+    - `PropertySheetDebug.props.default` -> `PropertySheetDebug.props`
+    - `PropertySheetRelease.props.default` -> `PropertySheetRelease.props`
+2. Open the `Property Manager` in the View menu.
+3. Edit the PropertySheetDebug and PropertySheetRelease to add a Post-build event that copies the output .dll into your XWA directory. for example:
+    - `copy /Y $(TargetPath) "c:\Program Files (x86)\GOG Galaxy\Games\Star Wars - X-Wing Alliance"`
+
+![image](https://user-images.githubusercontent.com/2017580/236959042-13180844-800b-4b37-abc8-67da4a2c19d0.png)
+
+### Configure Debugger
+
+To launch XWA directly with F5 and be able to run code step by step.
+1. Configure `ddraw` as start-up project (Right click over the project -> Set As Startup project)
+2. Debug -> ddraw Debug Properties
+
+![image](https://user-images.githubusercontent.com/2017580/236959596-131c9cfe-9cb4-4c04-bd92-3ddac6c1cf71.png)
+
