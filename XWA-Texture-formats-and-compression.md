@@ -27,20 +27,25 @@ Use: in-flight
 - Zipped PNG, JPG, GIF (effects ddraw)
  
   -  https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184518&hilit=Side#p184518
-- Cons: creates temporary unzipped files in the XWA folder
-- Redundant compression? If the base image format is already compressed like jpg and png, the zip will not reduce size much, but incur higher loading times.
+  - Cons: creates temporary unzipped files in the XWA folder
+  - Redundant compression? If the base image format is already compressed like jpg and png, the zip will not reduce size much, but incur higher loading times.
 
 # Potential improvements
 
 ## Use GPU native compression formats
-BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed)
+BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed).
+
+This would probably need profound changes in ddraw (resources format, shaders?).
 
 ## Use more balanced speed-to-size algorithms in DAT
 
 LZMA is slow to decompress which means long loading times.
 Something like LZ4 could be a better compromise.
 
+This would need small changes in the 32bit hook and DAT editor.
+
 ## Optimize DAT loading?
+Is the game engine only loading the minimum required information from a DAT? (Only the required image instead of the full package
 
 ## Uncompressed (tar?) image packages instead of zip
 
