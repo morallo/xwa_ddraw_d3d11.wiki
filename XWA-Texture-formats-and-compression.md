@@ -43,7 +43,7 @@ Something like LZ4 could be a better compromise.
 This would need small changes in the 32bit hook and DAT editor.
 
 ## Use GPU native compression formats
-BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed).
+BC7, BC5, DXT etc are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed).
 
 This would probably need profound changes in ddraw (resources format, shaders?). Currently, the performance bottleneck does not seem to be memory bandwidth so this would not be the best optimization.
 
