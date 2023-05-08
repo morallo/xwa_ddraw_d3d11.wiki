@@ -54,6 +54,7 @@ If ZIP is indeed redundant when images are already in lossy/lossless compressed 
 # References
 
 - https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184518&hilit=Side#p184518
+- https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184844&hilit=Format25c#p184844
 - https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11
 - https://developer.nvidia.com/astc-texture-compression-for-game-assets
 - https://aras-p.info/blog/2020/12/08/Texture-Compression-in-2020/
