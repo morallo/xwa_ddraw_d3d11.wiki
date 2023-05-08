@@ -1,0 +1,55 @@
+# Current XWA supported formats:
+
+## Uncompressed
+
+- Format 24:
+Format: 8-bit indexed colors and 8-bit alpha.
+Use: in-flight.
+
+- Format 25:
+Format: 32-bit ARGB.
+Use: in-flight.
+
+## Compressed on disk
+
+- Format 7:
+Format: 8-bit indexed colors and 1-bit alpha, rle compressed.
+Use: concourse or in-flight.
+
+- Format 23:
+Format: 8-bit indexed colors and 8-bit alpha, rle compressed.
+Use: concourse.
+
+- Format 25:
+Format: 32-bit ARGB, LZMA compressed.
+Use: in-flight
+
+- Zipped PNG, JPG, GIF (effects ddraw)
+ 
+  -  https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184518&hilit=Side#p184518
+- Cons: creates temporary unzipped files in the XWA folder
+- Redundant compression? If the base image format is already compressed like jpg and png, the zip will not reduce size much, but incur higher loading times.
+
+# Potential improvements
+
+## Use GPU native compression formats
+BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed)
+
+## Use more balanced speed-to-size algorithms in DAT
+
+LZMA is slow to decompress which means long loading times.
+Something like LZ4 could be a better compromise.
+
+## Optimize DAT loading?
+
+## Uncompressed (tar?) image packages instead of zip
+
+If ZIP is indeed redundant when images are already in lossy/lossless compressed formats like JPG and PNG, use some other file storage format that is faster to load.
+
+# References
+
+- https://www.xwaupgrade.com/phpBB3/viewtopic.php?p=184518&hilit=Side#p184518
+- https://learn.microsoft.com/en-us/windows/win32/direct3d11/texture-block-compression-in-direct3d-11
+- https://developer.nvidia.com/astc-texture-compression-for-game-assets
+- https://aras-p.info/blog/2020/12/08/Texture-Compression-in-2020/
+
