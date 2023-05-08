@@ -1,4 +1,4 @@
-# Current XWA supported formats:
+# Current XWA supported formats
 
 ## Uncompressed
 
