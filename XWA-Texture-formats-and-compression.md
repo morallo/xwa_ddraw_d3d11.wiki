@@ -35,17 +35,17 @@ Use: in-flight
 
 # Potential improvements
 
-## Use GPU native compression formats
-BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed).
-
-This would probably need profound changes in ddraw (resources format, shaders?).
-
 ## Use more balanced speed-to-size algorithms in DAT
 
 LZMA is slow to decompress which means long loading times.
 Something like LZ4 could be a better compromise.
 
 This would need small changes in the 32bit hook and DAT editor.
+
+## Use GPU native compression formats
+BC7, ASTC are supported directly by the GPU, which means no runtime decompression needed and better performance (lower memory bandwidth needed).
+
+This would probably need profound changes in ddraw (resources format, shaders?). Currently, the performance bottleneck does not seem to be memory bandwidth so this would not be the best optimization.
 
 ## Optimize DAT loading?
 Is the game engine only loading the minimum required information from a DAT? (Only the required image instead of the full package
