@@ -37,8 +37,10 @@ Use: in-flight
 
 ## Use more balanced speed-to-size algorithms in DAT
 
-LZMA is slow to decompress which means long loading times.
-Something like LZ4 could be a better compromise.
+~~LZMA is slow to decompress which means long loading times.~~
+~~Something like LZ4 could be a better compromise.~~
+
+After some benchmarks created by JeremyAnsel, compressing BMP, PNG, JPG images it seems the situation is in fact the opposite, at least with the implementations used. LZMA is faster to decompress, LZ4 is faster to compress ¯\(°_o)/¯ 
 
 This would need small changes in the 32bit hook and DAT editor.
 
