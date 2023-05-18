@@ -71,6 +71,12 @@ It needs to be enabled in Hooks.ini
 ShowDiagMessages = 1
 ```
 
+## Crash dumps
+
+In case of crash, hook_main will create a minidump in the XWA folder, that you can open with your tool of choice (for example Visual Studio) to understand the state of execution that led to the crash.
+
+The files will be named something similar to this `XwingAlliance_20230509_234528324_DDRAW.dmp`
+
 ## OpenXR
 
 Command Arguments: `skipintro 1>openxr_log.txt 2>&1`
