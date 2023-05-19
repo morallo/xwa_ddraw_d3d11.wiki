@@ -28,6 +28,8 @@ The library supports the following graphics and GPGPU frameworks as its backends
 - https://github.com/danielkrakowiak/Engine1
 
 # Articles
+
+- https://jacco.ompf2.com/2022/04/13/how-to-build-a-bvh-part-1-basics/
 - https://interplayoflight.wordpress.com/2020/07/21/using-embree-generated-bvh-trees-for-gpu-raytracing/
 - https://interplayoflight.wordpress.com/2018/09/04/hybrid-raytraced-shadows-part-2-performance-improvements/
 - http://three-eyed-games.com/2018/05/03/gpu-ray-tracing-in-unity-part-1/
