@@ -55,6 +55,8 @@ https://docs.nvidia.com/nsight-systems/tracing/
 
 ### Intel Graphics Performance Analyzers
 
+See https://github.com/morallo/xwa_ddraw_d3d11/wiki/Debugging-XWA#frame-analysis-with-intel-graphics-performance-analyzer
+
 https://software.intel.com/content/www/us/en/develop/tools/graphics-performance-analyzers.html
 
 https://software.intel.com/content/www/us/en/develop/documentation/gpa-getting-started/top/get-started-with-intel-gpa-for-windows-host.html
