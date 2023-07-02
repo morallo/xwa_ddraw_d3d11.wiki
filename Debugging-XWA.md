@@ -134,6 +134,7 @@ From [this blog](https://devblogs.microsoft.com/directx/d3dconfig-a-new-tool-to-
 ![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/36123e47-e9c6-48c2-99ee-b256558106ed)
 
 If the game exits to desktop without generating the error that you expect, you may need to disable the `Break on` functionality in the `Break Settings`tab:
+
 ![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/dd026a89-1a6f-4840-a95d-90de76d29368)
 
 ## d3dconfig command-line tool
