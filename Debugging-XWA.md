@@ -8,8 +8,10 @@ Meaning of the first parameter:
 - 2 means OutputDebugString
 - 3 means file (deusdbg.txt)
 
-Meaning of the second parameter:
-It's a mask. You can combine one or more if the Following values:
+<details>
+  <summary>Meaning of the second parameter (click to expand)</summary>
+<pre>
+It's a mask. You can combine one or more of the Following values:
 - 0 means None
 - 1 means Sfx
 - 2 means FFeedback
@@ -30,6 +32,8 @@ It's a mask. You can combine one or more if the Following values:
 - 40000 means GlobalLight
 - 80000 means Parser
 - ffffffff means All
+</pre>
+</details>
 
 Reference:
 
@@ -71,17 +75,7 @@ It needs to be enabled in Hooks.ini
 ShowDiagMessages = 1
 ```
 
-# Crash dumps
 
-In case of crash, hook_main will create a minidump in the XWA folder, that you can open with your tool of choice (for example Visual Studio) to understand the state of execution that led to the crash.
-
-The files will be named something similar to this `XwingAlliance_20230509_234528324_DDRAW.dmp`
-
-# OpenXR
-
-Command Arguments: `skipintro 1>openxr_log.txt 2>&1`
-
-Environment = `XR_LOADER_DEBUG=all; XR_RUNTIME_JSON=F:\Oculus\Support\oculus-runtime\oculus_openxr_32.json $(LocalDebuggerEnvironment)`
 
 # Frame analysis with Intel Graphics Performance Analyzer
 
@@ -97,8 +91,8 @@ With Intel GPA it's possible to capture a frame and re-play the rendering proces
 2. Run `Graphics Monitor` and configure XwingAlliance.exe in the Desktop Applications tab. Select Frame in the capture drop-down.
 ![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/71520c26-513d-491d-aa19-6320f884210b)
 3. Start the game by clicking on the `Start` light blue icon.
-4. Capture a frame with Ctrl+Shift+S
-5. In `Graphics Monitor`, you will have a new thumbnail of the frame capture appear on the right hand side. Double-click it. This will open Intel Graphics Frame Analyzer.
+4. Capture a frame with Ctrl+Shift+C
+5. In `Graphics Monitor`, you will have a new thumbnail of the frame capture appear on the right hand side. Double-click it. This will open `Intel Graphics Frame Analyzer`.
 
 In Graphics Frame Analyzer, you will have a timeline of the frame, with each draw call represented by a bar/rectangle. with height and width proportional to the time spent by the GPU on it. This can give you a quick idea of the most expensive GPU operations.
 
@@ -152,7 +146,8 @@ The most powerful way to use the debug layer messages is by debugging the game w
 
 However, you don't need a development environment to monitor the output of the debug layer. You can see the messages with [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview).
 
-Run `DebugView` and filter for the process ID of X-Wing Alliance. Alternatively, look for lines starting with `DX11`
+Run `DebugView` and filter for the process ID of X-Wing Alliance (17412 in the example below). Alternatively, look for lines starting with `D3D11`
+
 ```
 [17412] D3D11: DeviceChild reference counter underflow.  Release should not be called on objects with zero reference count.
 [17412] Exception 0x0000087D at 76A8D8A2 in KERNELBASE
@@ -162,3 +157,15 @@ Run `DebugView` and filter for the process ID of X-Wing Alliance. Alternatively,
 ## References
 - https://walbourn.github.io/direct3d-sdk-debug-layer-tricks/
 - https://learn.microsoft.com/en-us/windows/win32/direct3d11/using-the-debug-layer-to-test-apps
+
+# Crash dumps
+
+In case of crash, hook_main will create a minidump in the XWA folder, that you can open with your tool of choice (for example Visual Studio) to understand the state of execution that led to the crash.
+
+The files will be named something similar to this `XwingAlliance_20230509_234528324_DDRAW.dmp`
+
+# OpenXR
+
+Command Arguments: `skipintro 1>openxr_log.txt 2>&1`
+
+Environment = `XR_LOADER_DEBUG=all; XR_RUNTIME_JSON=F:\Oculus\Support\oculus-runtime\oculus_openxr_32.json $(LocalDebuggerEnvironment)`
