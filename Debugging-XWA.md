@@ -50,6 +50,8 @@ By default ddraw will output messages with OutputDebugString() with the prefix [
 
 Some of the hooks may also output debug information through this channel.
 
+You can also enable native XWA debug messages as indicated in the `Built-in logs` section above.
+
 They can be viewed in the debugging Output window of Visual Studio or with [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview)
 
 # Hook_diag
@@ -104,5 +106,59 @@ Also, it's possible to display the results of each step of the rendering process
 
 ![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/89fa3ac4-69eb-4c20-af98-7dbe9f1367a3)
 
+# DirectX Debug Layer
 
+To troubleshoot DirectX errors that don't generate a crash dump, it can be useful to enable the Direct3D Debug Layer. This will provide debug messages with details on why a certain D3D API call is failing.
 
+## Installation
+### Graphical interface
+Follow this tutorial:
+https://www.tenforums.com/tutorials/7565-manage-optional-features-windows-10-a.html
+
+Windows Menu > Settings > Apps & Features > Optional Features > Add a Feature
+You need to enable the **`Graphics Tools`** feature (it may have a different name in your language, like "Herramientas de gráficos" in Spanish).
+
+### Command line
+From [this blog](https://devblogs.microsoft.com/directx/d3dconfig-a-new-tool-to-manage-directx-control-panel-settings/)
+
+1. Open an elevated command-line prompt (right click over the `Command Line` menu entry, choose Run as Administrator)
+2. Enter the following command:
+`DISM /online /add-capability /capabilityname:Tools.Graphics.DirectX~~~~0.0.1.0`
+
+## Enable the debug layer for XWA
+### Graphical interface (DXCpl)
+1. Run DirectX Control Panel
+  a. From Visual Studio (Debug > Graphics > DirectX Control Panel)
+  b. Run the **`DXCpl.exe`** command
+2. Add xwingalliance.exe application in the Scope section
+3. Enable the Direct3D/DXGI Debug Layer
+4. Mute the Warning messages, as we are mostly interested in errors
+5. Apply
+
+**NOTE: Direct3D debug layer will have some impact on the performance. Make sure you disable it after your troubleshooting!!!**
+
+![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/36123e47-e9c6-48c2-99ee-b256558106ed)
+
+If the game exits to desktop without generating the error that you expect, you may need to disable the `Break on` functionality in the `Break Settings`tab:
+![image](https://github.com/morallo/xwa_ddraw_d3d11/assets/2017580/dd026a89-1a6f-4840-a95d-90de76d29368)
+
+## d3dconfig command-line tool
+https://devblogs.microsoft.com/directx/d3dconfig-a-new-tool-to-manage-directx-control-panel-settings/
+
+## How to check the output
+
+Now, every time you run the game, Direct3D will generate debug messages as configured with `DXCpl` or `d3dconfig`.
+The most powerful way to use the debug layer messages is by debugging the game with Visual Studio. This way, whenever there is an error message the game execution will pause and you will have access to the call stack, the values of the parameters etc.
+
+However, you don't need a development environment to monitor the output of the debug layer. You can see the messages with [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview).
+
+Run `DebugView` and filter for the process ID of X-Wing Alliance. Alternatively, look for lines starting with `DX11`
+```
+[17412] D3D11: DeviceChild reference counter underflow.  Release should not be called on objects with zero reference count.
+[17412] Exception 0x0000087D at 76A8D8A2 in KERNELBASE
+[17412] A crash dump has been generated at G:\juegos\XWA\XwingAlliance_20230702_183019448_KERNELBASE.dmp
+[17412] D3D11: DeviceChild reference counter underflow.  Release should not be called on objects with zero reference count.
+```
+## References
+- https://walbourn.github.io/direct3d-sdk-debug-layer-tricks/
+- https://learn.microsoft.com/en-us/windows/win32/direct3d11/using-the-debug-layer-to-test-apps
