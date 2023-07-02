@@ -109,8 +109,8 @@ To troubleshoot DirectX errors that don't generate a crash dump, it can be usefu
 Follow this tutorial:
 https://www.tenforums.com/tutorials/7565-manage-optional-features-windows-10-a.html
 
-Windows Menu > Settings > Apps & Features > Optional Features > Add a Feature
-You need to enable the **`Graphics Tools`** feature (it may have a different name in your language, like "Herramientas de gráficos" in Spanish).
+1. Windows Menu > Settings > Apps & Features > Optional Features > Add a Feature
+2. You need to enable the **`Graphics Tools`** feature (it may have a different name in your language, like "Herramientas de gráficos" in Spanish).
 
 ### Command line
 From [this blog](https://devblogs.microsoft.com/directx/d3dconfig-a-new-tool-to-manage-directx-control-panel-settings/)
