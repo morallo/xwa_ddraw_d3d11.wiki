@@ -20,7 +20,7 @@ Use: concourse or in-flight.
 Format: 8-bit indexed colors and 8-bit alpha, run-length-encoding compressed.
 Use: concourse.
 
-- Format 25:
+- Format 25C:
 Format: 32-bit ARGB, LZMA compressed.
 Use: in-flight
 
