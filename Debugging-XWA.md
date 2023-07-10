@@ -74,8 +74,17 @@ It needs to be enabled in Hooks.ini
 ; ShowDiagMessages = 0 (no) or 1 (yes)`
 ShowDiagMessages = 1
 ```
+Here is the reference for the different loading steps:
 
-
+- step 0 is start.
+- step 1 is mission file loading, global buffers initializing, and hangar sounds loading.
+- step 2 is tactical officers and wingmen sounds loading.
+- step 3 is 3d initializing, and OPTs loading.
+- step 4 is dat images loading
+- step 5 is ResData_LightingEffects initializing
+- step 6 is nothing
+- step 7 is backdrops initializing, and HUD initializing
+- step 8 is starships debris initializing
 
 # Frame analysis with Intel Graphics Performance Analyzer
 
