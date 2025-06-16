@@ -11,6 +11,10 @@ XPerf is a highly configurable command line tool to launch captures, usually inv
 
 WPR is a GUI version of Xperf, using XML profiles instead of batch files (for example, log.wprp packaged with GPUView).
 
+It can be installed with winget, and includes GPUView:
+
+`> winget install "Windows Performance Analyzer"`
+
 ### ovrlog
 
 https://developer.oculus.com/documentation/native/pc/dg-performance-tutorial/
@@ -21,9 +25,9 @@ https://developer.oculus.com/documentation/native/pc/dg-performance-tutorial/
 
 ### UIforETW
 
-https://github.com/google/UIforETW
+https://github.com/randomascii/UIforETW
 
-- Opensource GUI for XPerf, to ease the capturing of traces. It has some advantages over WPR but it's [not adapted to get GPUView captures](https://github.com/google/UIforETW/issues/124).
+- Opensource GUI for XPerf, to ease the capturing of traces. It has some advantages over WPR but it's [not ideal to get GPUView captures](https://github.com/google/UIforETW/issues/124).
 
 ## Analysis and visualization
 
