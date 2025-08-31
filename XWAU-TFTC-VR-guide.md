@@ -20,6 +20,13 @@ VD may have some advantages over the official (Air)Link for Oculus and other sta
 
 You need to buy the **standalone** version of Virtual Desktop in the Oculus Quest store, and NOT the original one in the PCVR store.
 
+#### Steam Link
+Search for the free Steam Link app in Meta Quest store and install it.
+
+Pair it with your computer running Steam. Open it in the VR headset and connect. You will then be able to see your desktop and launch XWAU normally.
+
+The functionality is mostly similar to Virtual Desktop, simpler but with less options. You don't need to install any Meta/Oculus software in your PC.
+
 ### Oculus Rift
   - Make sure your Rift (S) device is properly configured in Oculus Home application and that you can see the SteamVR "grid" environment when you launch it and put your HMD on.
 
