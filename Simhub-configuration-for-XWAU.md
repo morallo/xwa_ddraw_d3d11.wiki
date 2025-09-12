@@ -10,6 +10,7 @@ This is the application you can use to drive different hardware based on game pa
   - Wind simulators
 It comes with certain built-in effects based on standar telemetry parameters from supported games, mostly racing simulators. But it also supports creating your own custom effects with Javascript or their own NCalc language.
 
+Just download it from the official page and install it. The Free version is enough.
 
 ## SimHubUDPConnector (https://github.com/Dasde/SimHubUDPConnector)
 
@@ -19,3 +20,5 @@ Luckily, there is this nice plugin for it that will...
   - Listen for UDP telemetry
   - Parse any JSON data
   - Expose it as a SimHub property to be used in custom effects.
+
+Download the [latest release](https://github.com/Dasde/SimHubUDPConnector/releases) and copy the plugin DLL into the SimHub root folder.
