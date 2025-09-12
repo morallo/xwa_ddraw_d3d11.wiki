@@ -18,7 +18,7 @@ X-Wing Alliance is not supported by default in SimHub, so we need to somehow mak
 
 Luckily, there is this nice plugin for it that will...
   - Listen for UDP telemetry
-  - Parse any JSON data
+  - Parse any JSON data (flat (key,value) format)
   - Expose it as a SimHub property to be used in custom effects.
 
 Download the [latest release](https://github.com/Dasde/SimHubUDPConnector/releases) and copy the plugin DLL into the SimHub root folder.
