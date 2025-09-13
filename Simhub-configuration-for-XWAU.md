@@ -21,4 +21,59 @@ Luckily, there is this nice plugin for it that will...
   - Parse any JSON data (flat (key,value) format)
   - Expose it as a SimHub property to be used in custom effects.
 
-Download the [latest release](https://github.com/Dasde/SimHubUDPConnector/releases) and copy the plugin DLL into the SimHub root folder.
+Download the [latest release](https://github.com/Dasde/SimHubUDPConnector/releases) and copy the `DaZD.UDPConnector.dll` file from the `SimHub Plugin` into the SimHub root folder.
+
+When you run SimHub for the first time after this, it will show a `New plugin detected` dialog where you can enable it.
+
+# X-Wing Alliance configuration
+
+The telemetry is currently provided by the `Hook_XWACockpitLook`.
+You need a special version modified to provide the right format, currently in this branch:
+https://github.com/morallo/Hook_XWACockpitLook/tree/simhub_telemetry
+
+Pull Request is pending merge into the main branch:
+https://github.com/Prof-Butts/Hook_XWACockpitLook/pull/24
+
+Then, you need to add this to the `CockpitLook.cfg`:
+```
+UDP_telemetry_enabled = 1
+UDP_telemetry_port = 20777
+UDP_telemetry_server = 127.0.0.1
+UDP_telemetry_format = JSON
+```
+
+# SimHub configuration
+
+## Configuring the game
+Once the SimHubUDPConnector plugin is enabled, it will start listening as soon as you start SimHub.
+
+Since XWA is not supported natively by Simhub, we need to create a Custom Game profile:
+
+1. Click on the Settings menu at the bottom left
+2. Go to the `Custom Games` tab and click on `Create new custom game`
+3. Input the information like this:
+<img width="1200" height="1099" alt="image" src="https://github.com/user-attachments/assets/fbcad398-3ec5-4e88-acd3-bfd64cb542d6" />
+4. Go back to Home and choose the newly created game profile, and click on `Activate` to make sure SimHub is listening. You should see the `Running` message.
+<img width="1022" height="396" alt="image" src="https://github.com/user-attachments/assets/7894657e-026d-4b83-a5ec-3e1ad0d2138d" />
+
+## Visualizing the properties
+
+If you now start XWA, you will see that the properties are available in the `Available properties` tab in Simhub. You can filter by **`xwa`**
+This is very useful for debugging, but not the most convenient for visualization.
+I will try to create an overlay/dashboard to display/graph the values in real time in the game.
+
+## Creating a Profile
+
+Once the properties are available in SimHub, we need to create a profile to translate them into effects.
+TO BE CONTINUED...
+
+Go to the ShakeIt Bass Shakers profile
+
+
+
+
+
+
+
+
+ 
