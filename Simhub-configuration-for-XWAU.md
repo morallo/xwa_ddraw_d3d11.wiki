@@ -67,7 +67,22 @@ I will try to create an overlay/dashboard to display/graph the values in real ti
 Once the properties are available in SimHub, we need to create a profile to translate them into effects.
 TO BE CONTINUED...
 
-Go to the ShakeIt Bass Shakers profile
+# References
+
+## Documentation
+
+https://github.com/SHWotever/SimHub/wiki/Shake-It-for-bass-shakers
+https://github.com/SHWotever/SimHub/wiki/ShakeIt-V3-Effects-configuration/76829a6d87b6ba1be4d4ec79dbe9b039104b4365
+
+## Discussion
+
+https://www.overtake.gg/threads/tactile-immersion-general-discussion-hardware-software.137631/
+https://www.overtake.gg/threads/simhub-shakeit-bass-shakers-custom-4-corner-tire-slip.198455/page-4
+https://www.overtake.gg/threads/new-tactile-hardware-2023-2024.266698/
+https://www.overtake.gg/threads/simhub-shakeit-bass-shakers-custom-4-corner-tire-slip.198455/
+https://forum.reizastudios.com/threads/simhub-shakeit-bass-shakers-settings-sharing.24325/
+https://www.overtake.gg/downloads/simhub-shakeit-tactile-effects-multilayer-rpm.40504/
+https://www.overtake.gg/threads/dayton-audio-daex32ep-thruster-vs-tt25-puck.198850/
 
 
 
