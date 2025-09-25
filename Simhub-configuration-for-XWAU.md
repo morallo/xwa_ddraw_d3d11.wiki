@@ -62,10 +62,19 @@ If you now start XWA, you will see that the properties are available in the `Ava
 This is very useful for debugging, but not the most convenient for visualization.
 I will try to create an overlay/dashboard to display/graph the values in real time in the game.
 
-## Creating a Profile
+## Configure a ShakeIt Profile
 
 Once the properties are available in SimHub, we need to create a profile to translate them into effects.
-TO BE CONTINUED...
+I have created one profile with.
+The frequencies and volumes of each effect are only provided as an example. You should tune it to your setup (especially frequencies) and to your liking.
+
+To use it, download [this .siprofile file](https://gist.githubusercontent.com/morallo/c98fd1b2143a5c0c774f4b5fdf5a2d76/raw/1828f89a24019bc60f6fc5829cdfb976c17b9942/X-Wing%2520Alliance%2520Upgrade%2520-%2520X-Wing%2520Alliance%2520-%2520m0rgg.siprofile) and Import it into SimHub, from the `Profiles manager` in the ShakeIt tab.
+
+<img width="567" height="238" alt="image" src="https://github.com/user-attachments/assets/a7c248f5-cbb4-4913-8d99-4aeeacddc1b0" />
+
+<img width="400" height="52" alt="image" src="https://github.com/user-attachments/assets/8ff24ae2-8c6d-4b9c-b98c-0843a8c609c1" />
+
+Don't forget to configure your output to send the signal to the bass shakers!
 
 # References
 
