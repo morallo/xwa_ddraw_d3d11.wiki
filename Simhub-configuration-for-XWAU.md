@@ -40,6 +40,7 @@ UDP_telemetry_enabled = 1
 UDP_telemetry_port = 20777
 UDP_telemetry_server = 127.0.0.1
 UDP_telemetry_format = JSON
+UDP_telemetry_sparse = 0
 ```
 
 # SimHub configuration
