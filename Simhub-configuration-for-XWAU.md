@@ -28,11 +28,8 @@ When you run SimHub for the first time after this, it will show a `New plugin de
 # X-Wing Alliance configuration
 
 The telemetry is currently provided by the `Hook_XWACockpitLook`.
-You need a special version modified to provide the right format, currently in this branch:
-https://github.com/morallo/Hook_XWACockpitLook/tree/simhub_telemetry
-
-Pull Request is pending merge into the main branch:
-https://github.com/Prof-Butts/Hook_XWACockpitLook/pull/24
+You need the latest beta to have all the effects:
+https://github.com/morallo/Hook_XWACockpitLook/releases/tag/2.0.19_beta2
 
 Then, you need to add this to the `CockpitLook.cfg`:
 ```
@@ -40,7 +37,7 @@ UDP_telemetry_enabled = 1
 UDP_telemetry_port = 20777
 UDP_telemetry_server = 127.0.0.1
 UDP_telemetry_format = JSON
-UDP_telemetry_sparse = 0
+UDP_telemetry_sparse = 1
 ```
 
 # SimHub configuration
@@ -69,7 +66,7 @@ Once the properties are available in SimHub, we need to create a profile to tran
 I have created one profile with.
 The frequencies and volumes of each effect are only provided as an example. You should tune it to your setup (especially frequencies) and to your liking.
 
-To use it, download [this .siprofile file](https://gist.githubusercontent.com/morallo/c98fd1b2143a5c0c774f4b5fdf5a2d76/raw/1828f89a24019bc60f6fc5829cdfb976c17b9942/X-Wing%2520Alliance%2520Upgrade%2520-%2520X-Wing%2520Alliance%2520-%2520m0rgg.siprofile) and Import it into SimHub, from the `Profiles manager` in the ShakeIt tab.
+To use it, download [this .siprofile file](https://gist.githubusercontent.com/morallo/c98fd1b2143a5c0c774f4b5fdf5a2d76/raw/063c932886bbb44b790477e9b1a4dc97e4b5594a/X-Wing%2520Alliance%2520Upgrade%2520-%2520X-Wing%2520Alliance%2520-%2520m0rgg.siprofile) and Import it into SimHub, from the `Profiles manager` in the ShakeIt tab.
 
 <img width="567" height="238" alt="image" src="https://github.com/user-attachments/assets/a7c248f5-cbb4-4913-8d99-4aeeacddc1b0" />
 
