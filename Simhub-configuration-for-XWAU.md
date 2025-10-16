@@ -11,7 +11,7 @@ This is the application you can use to drive different hardware based on game pa
 
 It comes with certain built-in effects based on standar telemetry parameters from supported games, mostly racing simulators. But it also supports creating your own custom effects with Javascript or their own NCalc language.
 
-Just download it from the official page and install it. The Free version is enough.
+Just download it from the official page and install it. The Free version is enough, although the license will increase the telemetry update rate from 10Hz to 60Hz
 
 ## SimHubUDPConnector (https://github.com/Dasde/SimHubUDPConnector)
 
