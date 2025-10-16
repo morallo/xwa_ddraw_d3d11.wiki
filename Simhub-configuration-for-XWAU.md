@@ -8,6 +8,7 @@ This is the application you can use to drive different hardware based on game pa
   - Custom USB devices (Arduino)
   - Motion Simulators
   - Wind simulators
+
 It comes with certain built-in effects based on standar telemetry parameters from supported games, mostly racing simulators. But it also supports creating your own custom effects with Javascript or their own NCalc language.
 
 Just download it from the official page and install it. The Free version is enough.
