@@ -13,5 +13,7 @@
 
 ## Frame pacing
 * https://raphlinus.github.io/ui/graphics/gpu/2021/10/22/swapchain-frame-pacing.html
+* https://medium.com/@alen.ladavac/the-elusive-frame-timing-168f899aec92
+* https://medium.com/@tglaiel/how-to-make-your-game-run-at-60fps-24c61210fe75
 * https://gafferongames.com/post/fix_your_timestep/
 * https://walbourn.github.io/understanding-game-time-revisited/
