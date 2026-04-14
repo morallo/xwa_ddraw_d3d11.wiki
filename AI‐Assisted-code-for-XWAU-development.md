@@ -28,4 +28,4 @@ This is just my current setup. Feel free to reproduce it and if you find problem
 7. Create a new Project in OpenCode pointing to the project folder.
 8. Create a new Session with a free model and ask it to confirm that it has access to the Ghidra MCP server.
 9. ...
-10. ~~Profit~~! Ask XWAU (even more) **AWESOME**
+10. ~~Profit~~! Prompt AI to make XWAU (even more) **AWESOME**
