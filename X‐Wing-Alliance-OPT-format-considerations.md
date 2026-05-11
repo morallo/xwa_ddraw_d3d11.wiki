@@ -4,7 +4,7 @@ The convention in the editing tools is a left-handed coordinate system:
 * Up = +Z
 * Right = +X
 
-This is different from the usual convention (right-handed) used by Blender.
+This is different from the usual convention (right-handed) used by Blender where +X = Left (when looking in the forward direction).
 
 # Mesh Rotation
 
