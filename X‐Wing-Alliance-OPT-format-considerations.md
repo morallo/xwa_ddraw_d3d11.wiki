@@ -34,7 +34,9 @@ In JeremyaFr's words:
 
 > From the game engine pov the first speed increases the mesh angle and the second speed decreases the mesh angle.
 >The meaning of the values depends on the sfoils type.
+>
 >For the sfoils the initial state is opened then they can be closed. When the angle increases the sfoil is closing. So the meaning is "closing speed" and "opening speed".
+>
 >For the landing gears the initial state is closed then they can be opened. When the angle increases the gear is opening. So the meaning is "opening speed" and "closing speed".
 
 ### SFoils
