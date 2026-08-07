@@ -16,6 +16,7 @@ The end goal of the XWAU team is to make it as easy to install as in Windows, bu
 1. Launch the installation of the mods from XwaInstallerManager and let them finish.
 1. Download the new [Alliance launcher release zip](https://github.com/JeremyAnsel/XwaAlliance/releases/download/v3.0.1/XwaAlliance.zip) from github and extract Alliance.exe into the XWAU2025 folder.
     - You will need to rename the existing Alliance.EXE (with capital EXE) or make sure it is overwritten with the new one (Alliance.exe)
+1. Download the [WIP XwaInstallerRunner](https://cdn.discordapp.com/attachments/723650717008789665/1534290488943710268/XwaInstallerRunner_WIP_2608042156zip.zip?ex=6a76e29e&is=6a75911e&hm=7d3794b9c012c5a4739a31b70d6a0b62fb9351a64a647cf51dea787ee2085b08&) and extract the 2 files inside the XWA/XwaInstallerRunner folder (otherwise Babu Friks configurator and CraftManager won't work. 
 1. Download the new [tgsmush.zip](https://raw.githubusercontent.com/JeremyAnsel/xwa_TgSmush/master/TgSmush2/zip/TgSmush.zip) from github and extract the .dll and .cfg into the XWAU2025 folder.
     - You will need to rename the existing TGSMUSH.DLL (all capitals) or make sure it is overwritten with the new one (TgSmush.dll)
 1. Download the [updated golden ddraw](https://github.com/JeremyAnsel/xwa_ddraw_d3d11/releases/download/v1.3.51/xwa_ddraw_d3d11.1.3.51.zip) from github and extract the ddraw_golden.dll and XwaDDrawPlayer.exe into XWAU2025 folder.
