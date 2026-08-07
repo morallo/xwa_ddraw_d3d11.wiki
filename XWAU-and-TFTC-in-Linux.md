@@ -38,8 +38,8 @@ Once the changes proposed by Peter or equivalent are published as official XWAU 
 
 ## Lutris scripts
 
-https://lutris.net/games/star-wars-x-wing-alliance/
-https://github.com/dhollinger/lutris_installers/tree/master/Star%20Wars%3A%20X-Wing%20Alliance
+- https://lutris.net/games/star-wars-x-wing-alliance/
+- https://github.com/dhollinger/lutris_installers/tree/master/Star%20Wars%3A%20X-Wing%20Alliance
 
 Originally created by EagleDelta2 with some contributions from m0rgg, they are now deprecated. They tried to work around the previously existing incompatibilities that prevented HD videos and HD concourse to work in Wine.
 
@@ -48,7 +48,9 @@ They will surely be updated once the process to make it work is well established
 ## Other reference documentation
 
 Darkview has created a community document that provides some context about the current situation:
+
 https://docs.google.com/document/d/1gWb5X2rR39GXQjlVJKZ3r9v6104iQIXndpSGlrR54ho/edit?tab=t.0
 
 The most recent forum post discussing Linux compatibility
+
 https://forums.xwaupgrade.com/viewtopic.php?t=14620
