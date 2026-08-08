@@ -8,7 +8,11 @@ Fortunately, in the summer of 2026 there have been changes from JeremyaFr and co
 The end goal of the XWAU team is to make it as easy to install as in Windows, but there are still some of the required components that are not included in the official releases. Hence the process to make it work is a bit cumbersome.
 
 1. Install XWA from Steam or GOG, so that you have a directory with the vanilla game.
-1. Create a x64 wine prefix, no special dependencies needed. You can do this manually or let Lutris do it for you.
+1. Create a x64 wine prefix. You can do this manually or let Lutris do it for you.
+1. Install with winetricks the fonts:
+    - Arial
+    - Consolas
+    - Verdana
 1. Optional step is to configure the wine prefix dpi to 112dpi at least for better display of XwaInstallerManager icons. 
 1. Download the latest [XwaInstallerManager WIP](https://github.com/morallo/xwa_ddraw_d3d11/releases/download/20260808_linux/XwaInstallerManager_WIP_2608021415.zip) and run it within the wine prefix.
 1. Configure XwaInstallerManager settings to point to the vanilla game folder and the target folder where the mods will be installed.
