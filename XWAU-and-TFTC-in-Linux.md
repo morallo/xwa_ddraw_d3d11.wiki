@@ -14,7 +14,7 @@ The end goal of the XWAU team is to make it as easy to install as in Windows, bu
     - Consolas
     - Verdana
 1. Optional step is to configure the wine prefix dpi to 112dpi at least for better display of XwaInstallerManager icons. 
-1. Download the latest [XwaInstallerManager WIP](https://github.com/morallo/xwa_ddraw_d3d11/releases/download/20260808_linux/XwaInstallerManager_WIP_2608021415.zip) and run it within the wine prefix.
+1. Download the latest [XwaInstallerManager WIP](https://github.com/morallo/xwa_ddraw_d3d11/releases/download/20260808_linux/XwaInstallerManager_WIP_2608091320.zip) and run it within the wine prefix.
 1. Configure XwaInstallerManager settings to point to the vanilla game folder and the target folder where the mods will be installed.
 1. Download the required mods from XwaInstallerManager (if you have not downloaded them beforehand into the InstallerPackages folder)
 1. Launch the installation of the mods XWAU2025 1.0.0 and the 1.1.0 update from XwaInstallerManager and let them finish.
